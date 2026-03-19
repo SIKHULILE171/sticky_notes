@@ -1,0 +1,14 @@
+<!-- notes/templates/notes/note_form.html -->
+{% extends "notes/base.html" %}
+
+{% block title %}Note Form{% endblock %}
+
+{% block content %}
+<h2>{% if form.instance.pk %}Edit Note{% else %}New Note{% endif %}</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save</button>
+</form>
+<a href="{% url 'note_list' %}">Cancel</a>
+{% endblock %}
