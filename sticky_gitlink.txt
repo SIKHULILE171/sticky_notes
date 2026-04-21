@@ -1,0 +1,1 @@
+https://github.com/SIKHULILE171/sticky_notes_django
